@@ -2,9 +2,9 @@
   <rect x="0" y="0" width="640" height="360" fill="#ffffff"/>
   <rect x="5" y="5" width="630" height="350" fill="none" stroke="#333333"/>
   <rect x="15" y="15" width="610" height="45" fill="#dbe4f0" stroke="#333333"/>
-  <text x="320" y="43" text-anchor="middle" font-size="14" fill="#1a1a1a">PatentPrep (header) - Study | Quiz tabs</text>
+  <text x="320" y="43" text-anchor="middle" font-size="14" fill="#1a1a1a">PatentPrep (header) - Flashcards | Quiz</text>
   <rect x="15" y="75" width="390" height="40" fill="#ffffff" stroke="#333333"/>
-  <text x="210" y="100" text-anchor="middle" font-size="12" fill="#1a1a1a">Chapter filter (dropdown)</text>
+  <text x="210" y="100" text-anchor="middle" font-size="12" fill="#1a1a1a">Chapter/topic filter (dropdown)</text>
   <rect x="15" y="125" width="390" height="160" fill="#fdf6dd" stroke="#333333"/>
   <text x="210" y="200" text-anchor="middle" font-size="13" fill="#1a1a1a">FLASHCARD (click to flip)</text>
   <rect x="15" y="295" width="120" height="35" fill="#eeeeee" stroke="#333333"/>

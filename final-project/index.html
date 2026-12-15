@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MPEP Flashcards</title>
+    <meta name="description" content="Study MPEP topics with flashcards and quizzes.">
+    <link rel="icon" type="image/svg+xml" href="./images/favicon.svg">
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="./index.html" aria-label="MPEP Flashcards home">
+                <img src="./images/logo.svg" alt="MPEP Flashcards" width="320" height="90">
+            </a>
+            <nav class="header-navigation" aria-label="Main navigation">
+                <a class="mode-link active" href="./index.html" aria-current="page">Flashcards</a>
+                <a class="mode-link" href="./quiz.html">Quiz</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <h1 class="visually-hidden">Patent Bar Flashcards</h1>
+        <section aria-label="Flashcard study">
+            <div class="study-toolbar">
+                <label for="chapter-filter">Chapter or topic</label>
+                <select id="chapter-filter">
+                    <option value="all">All chapters and topics</option>
+                </select>
+            </div>
+
+            <div class="study-layout">
+                <div class="card-column">
+                    <article id="flashcard" class="flashcard" role="button" tabindex="0" aria-pressed="false" aria-label="Flashcard. Press Enter or Space to flip.">
+                        <div class="flashcard-inner">
+                            <div class="card-face card-front">
+                                <span class="card-label">Question</span>
+                                <p class="card-question"></p>
+                            </div>
+                            <div class="card-face card-back">
+                                <span class="card-label">Answer</span>
+                                <p class="card-answer"></p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <div class="learning-actions" role="group" aria-label="Mark card status">
+                        <button id="know-it" type="button" class="button known-button">Know It</button>
+                        <button id="still-learning" type="button" class="button secondary-button">Still Learning</button>
+                    </div>
+
+                    <div class="card-navigation">
+                        <button id="previous" type="button" class="nav-button" aria-label="Previous card">&#8592; Previous</button>
+                        <span id="card-position" class="card-position">Card 1 of 16</span>
+                        <button id="next" type="button" class="nav-button" aria-label="Next card">Next &#8594;</button>
+                    </div>
+                </div>
+
+                <aside class="stats-panel" aria-label="Study progress">
+                    <img src="./images/patent-documents.svg" alt="Illustration of patent application documents and a study book" class="stats-image" width="320" height="200">
+                    <h2>Study Progress</h2>
+                    <progress id="task-progress" value="0" max="100" aria-label="Study progress"></progress>
+                    <p id="progress-count">0 known of 16 cards</p>
+                    <div class="stats-grid">
+                        <div><strong id="known-count">0</strong><span>Known</span></div>
+                        <div><strong id="learning-count">16</strong><span>Learning</span></div>
+                    </div>
+                    <p class="best-score">Best quiz score: <strong id="best-quiz-score">0 / 10</strong></p>
+                </aside>
+            </div>
+        </section>
+    </main>
+
+    <script type="module" src="./flashcards.js"></script>
+</body>
+</html>

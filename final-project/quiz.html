@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz | Patent Bar Flashcards</title>
+    <meta name="description" content="Test your MPEP knowledge with a timed multiple-choice quiz.">
+    <link rel="icon" type="image/svg+xml" href="./images/favicon.svg">
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="./index.html" aria-label="Patent Bar Flashcards home">
+                <img src="./images/logo.svg" alt="Patent Bar Flashcards" width="320" height="90">
+            </a>
+            <nav class="header-navigation" aria-label="Main navigation">
+                <a class="mode-link" href="./index.html">Flashcards</a>
+                <a class="mode-link active" href="./quiz.html" aria-current="page">Quiz</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <h1 class="visually-hidden">Timed MPEP quiz</h1>
+        <section class="quiz-shell" aria-label="Timed practice quiz">
+            <div class="quiz-layout">
+                <div class="quiz-main">
+                    <div class="quiz-status">
+                        <div><span class="status-label">Time</span><strong id="quiz-time">01:30</strong></div>
+                        <div><span class="status-label">Question</span><strong id="quiz-progress">1 / 10</strong></div>
+                        <div><span class="status-label">Score</span><strong id="quiz-score">0</strong></div>
+                    </div>
+
+                    <div class="question-card">
+                        <p id="quiz-chapter" class="quiz-chapter"></p>
+                        <div id="quiz-question" class="quiz-question" aria-live="polite"></div>
+                    </div>
+                    <div id="answer-options" class="answer-options"></div>
+                    <div id="quiz-feedback" class="quiz-feedback" aria-live="polite"></div>
+                </div>
+
+                <aside class="quiz-summary" aria-label="Quiz progress">
+                    <h2>Quiz Progress</h2>
+                    <p>Score: <strong id="quiz-panel-score">0</strong></p>
+                    <p>Best quiz score: <strong id="quiz-panel-best">0 / 10</strong></p>
+                    <progress id="quiz-progress-bar" value="0" max="10" aria-label="Quiz questions completed"></progress>
+                    <p id="quiz-panel-progress">0 of 10 questions completed</p>
+                </aside>
+            </div>
+        </section>
+    </main>
+
+    <script type="module" src="./quiz.js"></script>
+</body>
+</html>

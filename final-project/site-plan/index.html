@@ -33,14 +33,16 @@
 			<ul>
 				<li><strong>Flashcard study mode:</strong> Cards are rendered from a JavaScript array of card objects. Clicking a 
 					card flips it to reveal the answer, and Next/Previous buttons move through the deck.</li>
-				<li><strong>Chapter filter:</strong> A dropdown filters the deck by MPEP chapter using the <em>filter</em> array 
+				<li><strong>Chapter/topic filter:</strong> A dropdown filters the deck by MPEP chapter or exam topic using the <em>filter</em> array
 					method, and the deck re-renders with only the matching cards.</li>
 				<li><strong>Know / Still Learning buttons:</strong> Each card can be marked known or still learning. Conditional 
 					branching updates the card's status, the progress bar width, and the counts in the stats area.</li>
-				<li><strong>Quiz mode:</strong> A timed quiz checks the selected answer with conditional logic, gives immediate 
-					right/wrong feedback, and computes the final score using the <em>reduce</em> array method.</li>
+				<li><strong>Quiz mode:</strong> A 90-second timed quiz checks the selected answer with conditional logic, gives immediate
+					right/wrong feedback, and tracks the score. A progress panel shows the current score, best score, and questions completed; the best score is found with <em>reduce</em>.</li>
+				<li><strong>Page navigation:</strong> The flashcards are the home page, and the timed quiz is a separate child page linked from the shared header.</li>
 				<li><strong>Progress persistence:</strong> Card status and quiz history are saved to localStorage so progress 
-					survives page reloads. The stats area is built with <em>forEach</em> and <em>map</em>.</li>
+					survives page reloads. Known and learning totals are calculated with <em>reduce</em>.</li>
+				<li><strong>JavaScript modules:</strong> The app imports quiz-history storage behavior from a separate ES module.</li>
 				<li><strong>Organization:</strong> The code is split into multiple functions: renderDeck, flipCard, filterByChapter, 
 					markCard, startQuiz, checkAnswer, updateStats, and saveProgress.</li>
 			</ul>
@@ -103,37 +105,38 @@
 				<li>WHEN the user changes the chapter dropdown, filter the cards array by the selected chapter and re-render the deck starting at index 0.</li>
 				<li>WHEN the user clicks "Know It" or "Still Learning", set the current card's known property, save progress to localStorage, and call updateStats.</li>
 				<li>updateStats: count known cards with reduce, set the progress bar width as a percentage, and update the known/learning/total text.</li>
-				<li>WHEN the user starts the quiz, select 10 questions, start a countdown timer, and show one question with answer buttons.</li>
+				<li>WHEN the user opens the Quiz child page, select up to 10 questions, start a 90-second countdown timer, and show one question with answer buttons.</li>
 				<li>WHEN the user picks an answer, IF it matches the correct answer, add a point and show green feedback, ELSE show red feedback with the correct answer; then advance.</li>
 				<li>WHEN the quiz ends (all questions answered OR the timer reaches zero), show the final score, save it to quiz history in localStorage, and offer a restart button.</li>
 			</ol>
 
 			<h3>Wireframes</h3>
 			<p>
-				The app is a single page with two views switched by tabs: a Study view (flashcards) and a Quiz view.
-				Wireframes for both views are below, with the Study view shown in mobile and desktop layouts.
+				The home page is the flashcard study experience, and a linked Quiz child page provides timed practice.
+				Both pages share the same header, visual style, and mobile-first responsive layout. Wireframes for both
+				pages are below, with the home page shown in mobile and desktop layouts.
 			</p>
 
-			<h3>Landing page (Study view)</h3>
+			<h3>Home page (Flashcards)</h3>
 			<p>
-				The landing page opens on the Study view. The header carries the logo and the Study/Quiz tabs. Below it,
-				a chapter filter dropdown, then the flashcard itself: clicking the card flips it, and the Know It and
+				The home page opens on the flashcard deck. The header carries the logo and links to Flashcards and the Quiz child page. Below it,
+				a chapter/topic filter dropdown, then the flashcard itself: clicking the card flips it, and the Know It and
 				Still Learning buttons sit directly under it with Prev/Next navigation. A progress bar and known/total
 				counts close the page on mobile. On wider screens (700px and up) the stats move into a side panel next to
-				the card, and the page's one content image (patent documents, with descriptive alt text) appears there.
+				the card, with an original patent-document illustration and descriptive alt text.
 			</p>
-			<img src="images/wireframe-study-mobile.svg" alt="Wireframe of the mobile study view: header, mode tabs, chapter dropdown, flashcard, Know It and Still Learning buttons, progress bar" width="300">
+			<img src="images/wireframe-study-mobile.svg" alt="Wireframe of the mobile flashcards home page: header links, chapter/topic filter, flashcard, Know It and Still Learning buttons, progress bar" width="300">
 			<img src="images/wireframe-study-desktop.svg" alt="Wireframe of the desktop study view: header across the top, flashcard on the left, stats panel on the right" width="640">
 
-			<h3>Quiz view</h3>
+			<h3>Quiz child page</h3>
 			<p>
-				The Quiz view keeps the same header and shell. A timer and question counter sit above the question card,
-				followed by four answer buttons. Feedback (correct or incorrect, with the score so far) appears under the
-				answers after each pick. When the quiz ends, the final screen shows the total score, the best previous
-				score from localStorage, and a restart button.
+				The Quiz page reuses the same header and shell. A 90-second timer and question counter sit above the
+				question card, which shows the MPEP chapter or exam topic. Four answer buttons follow, with feedback under the answers.
+				On desktop, a side panel shows the current score, best score, and questions completed. When the quiz ends,
+				the final screen shows the total score and a restart button.
 			</p>
-			<img src="images/wireframe-quiz.svg" alt="Wireframe of the quiz view: header, timer and question counter, question card, four answer buttons, feedback area" width="300">
-			<img src="images/wireframe-quiz-desktop.svg" alt="Wireframe of the desktop quiz view: header, timer and question counter, question card, four answer buttons, feedback area" width="640">
+			<img src="images/wireframe-quiz.svg" alt="Wireframe of the mobile quiz child page: header links, timer and question counter, question card, four answer buttons, feedback area" width="300">
+			<img src="images/wireframe-quiz-desktop.svg" alt="Wireframe of the desktop quiz child page: header links, timer and question counter, question card, four answer buttons, feedback area, and progress panel" width="640">
 		</main>
 	</body>
 </html>

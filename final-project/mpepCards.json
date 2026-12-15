@@ -1,0 +1,914 @@
+[
+  {
+    "id": 1,
+    "mpep_chapter": "Chapter 0100",
+    "topic": "Secrecy, Access, National Security, and Foreign Filing",
+    "front": "What are the three ways to obtain a foreign filing license under MPEP § 140?",
+    "back": "1) Automatically upon the passage of 6 months after filing a U.S. application (unless a secrecy order is imposed), 2) Explicitly on the official filing receipt, or 3) By filing a petition for a foreign filing license (37 CFR 5.12)."
+  },
+  {
+    "id": 2,
+    "mpep_chapter": "Chapter 0200",
+    "topic": "Types, Cross-Noting, and Status of Application",
+    "front": "What is required to claim priority to a U.S. provisional application under 35 U.S.C. § 119(e)?",
+    "back": "1) Copendency (nonprovisional filed within 12 months of provisional), 2) Specific reference to the provisional in an Application Data Sheet (ADS) within the later of 4 months from filing or 16 months from the provisional filing date, 3) At least one common inventor, and 4) Adequate § 112(a) support in the provisional."
+  },
+  {
+    "id": 3,
+    "mpep_chapter": "Chapter 0500",
+    "topic": "Receipt and Handling of Mail and Papers",
+    "front": "When does Priority Mail Express (37 CFR 1.10) establish a filing date, and what is required?",
+    "back": "It grants the date of deposit with the USPS (Priority Mail Express Post Office to Addressee service) as the filing date. A certificate of mailing is not required, though including the label number on the papers is recommended for verification."
+  },
+  {
+    "id": 4,
+    "mpep_chapter": "Chapter 0600",
+    "topic": "Parts, Form, and Content of Application",
+    "front": "What is the minimum needed to obtain a filing date for a nonprovisional utility patent application?",
+    "back": "Under the Patent Law Treaties Implementation Act (PLTIA), only a specification (with or without claims) and any required drawings (if necessary to understand the subject matter) are required. Filing fees, claims, and the inventor's oath/declaration can be submitted later."
+  },
+  {
+    "id": 5,
+    "mpep_chapter": "Chapter 0700",
+    "topic": "Examination of Applications",
+    "front": "What is the maximum statutory period for reply to an Office Action under 35 U.S.C. § 133, and what is the typical shortened statutory period (SSP)?",
+    "back": "The maximum statutory period is 6 months (cannot be extended). The typical SSP for a non-final or final Office Action on the merits is 3 months, extendable up to the 6-month maximum with a petition and fee."
+  },
+  {
+    "id": 6,
+    "mpep_chapter": "Chapter 0800",
+    "topic": "Restriction in Applications; Double Patenting",
+    "front": "When is a terminal disclaimer effective to overcome a non-statutory (obviousness-type) double patenting rejection?",
+    "back": "When the conflicting patent or application is commonly owned (or subject to a joint research agreement), and the terminal disclaimer disclaims the terminal part of the statutory term extending beyond the expiration date of the reference patent and agrees that the patents will be enforceable only while commonly owned."
+  },
+  {
+    "id": 7,
+    "mpep_chapter": "Chapter 1200",
+    "topic": "Appeal",
+    "front": "When does jurisdiction over an application pass to the Patent Trial and Appeal Board (PTAB) during an ex parte appeal?",
+    "back": "Upon the filing of a reply brief or the expiration of time to file a reply brief (2 months from the Examiner's Answer), whichever is earlier (37 CFR 41.35)."
+  },
+  {
+    "id": 8,
+    "mpep_chapter": "Chapter 1400",
+    "topic": "Correction of Patents",
+    "front": "What is the deadline for filing a broadening reissue application under 35 U.S.C. § 251?",
+    "back": "Within 2 years from the grant of the original patent. A broadening reissue enlarges the scope of the claims in any respect (even if narrowed in other respects) and must be signed by all inventors."
+  },
+  {
+    "id": 9,
+    "mpep_chapter": "Chapter 1800",
+    "topic": "Patent Cooperation Treaty (PCT)",
+    "front": "What are the two ways an international PCT application can enter the U.S. national stage?",
+    "back": "1) National Stage Entry under 35 U.S.C. § 371 (within 30 months of the earliest priority date), or 2) Bypass Continuation under 35 U.S.C. § 111(a) claiming priority to the pending PCT application under § 120."
+  },
+  {
+    "id": 10,
+    "mpep_chapter": "Chapter 2000",
+    "topic": "Duty of Disclosure",
+    "front": "Who owes the Duty of Disclosure (37 CFR 1.56), and when does that duty end?",
+    "back": "Every individual substantively involved in the preparation or prosecution of the application (inventors, attorneys/agents, and assignees). The duty continues until the patent issues or the application becomes abandoned."
+  },
+  {
+    "id": 11,
+    "mpep_chapter": "Chapter 2100",
+    "topic": "35 U.S.C. § 101 - Subject Matter Eligibility",
+    "front": "What is the two-step Alice/Mayo framework (MPEP § 2106) for determining patent-eligible subject matter?",
+    "back": "Step 1: Is the claim directed to a statutory category (process, machine, manufacture, composition of matter)? Step 2A: Is the claim directed to a judicial exception (abstract idea, law of nature, natural phenomenon), and if so, does it integrate the exception into a practical application? Step 2B: If not integrated, do additional elements amount to 'significantly more' (an inventive concept)?"
+  },
+  {
+    "id": 12,
+    "mpep_chapter": "Chapter 2100",
+    "topic": "35 U.S.C. § 102 - AIA Prior Art & Exceptions",
+    "front": "What is the 1-year grace period exception under AIA 35 U.S.C. § 102(b)(1)?",
+    "back": "A disclosure made 1 year or less before the effective filing date is NOT prior art under § 102(a)(1) if: (A) the disclosure was made by the inventor, a joint inventor, or another who obtained the subject matter directly/indirectly from the inventor; OR (B) the subject matter had been publicly disclosed by the inventor (or someone who obtained it from them) prior to the third-party disclosure."
+  },
+  {
+    "id": 13,
+    "mpep_chapter": "Chapter 2100",
+    "topic": "35 U.S.C. § 103 - Nonobviousness",
+    "front": "What are the four factual inquiries established in Graham v. John Deere for determining obviousness under § 103?",
+    "back": "1) Determining the scope and content of the prior art, 2) Ascertaining the differences between the claimed invention and the prior art, 3) Resolving the level of ordinary skill in the pertinent art (PHOSITA), and 4) Evaluating objective evidence of nonobviousness (secondary considerations like commercial success, long-felt need, failure of others)."
+  },
+  {
+    "id": 14,
+    "mpep_chapter": "Chapter 2100",
+    "topic": "35 U.S.C. § 112 - Specification Requirements",
+    "front": "What are the three distinct requirements of 35 U.S.C. § 112(a)?",
+    "back": "1) Written Description (shows the inventor was in possession of the claimed invention at filing), 2) Enablement (teaches a PHOSITA how to make and use the invention without undue experimentation - Wands factors), and 3) Best Mode (discloses the best way contemplated by the inventor to carry out the invention)."
+  },
+  {
+    "id": 15,
+    "mpep_chapter": "Chapter 2200 & 2600",
+    "topic": "Post-Grant Proceedings (Reexamination & AIA Trials)",
+    "front": "What is the threshold standard for granting an Ex Parte Reexamination versus an Inter Partes Review (IPR)?",
+    "back": "Ex Parte Reexamination requires a 'Substantial New Question of Patentability' (SNQ) based on patents and printed publications. Inter Partes Review (IPR) requires a 'reasonable likelihood that the petitioner would prevail' with respect to at least one challenged claim based on §§ 102 or 103 patents and printed publications."
+  },
+  {
+    "id": 16,
+    "mpep_chapter": "Chapter 2500",
+    "topic": "Maintenance Fees",
+    "front": "When are utility patent maintenance fees due without a surcharge, and what is the grace period?",
+    "back": "Due at 3.5, 7.5, and 11.5 years after the date of grant (payable window opens 6 months prior: 3–3.5, 7–7.5, and 11–11.5 years). There is a 6-month grace period after each due date where payment can be made with a surcharge."
+  },
+  {
+    "id": 101,
+    "mpep_chapter": "Question 1 · Exam Foundations and the Clock",
+    "topic": "Question 1 · Exam Foundations and the Clock",
+    "front": "Inventor Ortiz filed a provisional application on Friday, July 5, 2024. She wants to file a nonprovisional application claiming the benefit of the provisional under 35 U.S.C. 119(e). In accordance with the patent laws, rules and procedures as related in the MPEP, what is the last day she may file the nonprovisional application and still claim the benefit of the provisional, without any petition to restore the benefit?",
+    "back": "Monday, July 7, 2025",
+    "options": [
+      "Friday, July 4, 2025",
+      "Saturday, July 5, 2025",
+      "Thursday, July 3, 2025",
+      "Tuesday, July 8, 2025",
+      "Monday, July 7, 2025"
+    ],
+    "correct_index": 4,
+    "source": "https://patentlawjoe.com/patent-bar/practice-questions"
+  },
+  {
+    "id": 102,
+    "mpep_chapter": "Question 2 · Exam Foundations and the Clock",
+    "topic": "Question 2 · Exam Foundations and the Clock",
+    "front": "In accordance with the patent laws, rules and procedures as related in the MPEP, a registered practitioner deposits a complete nonprovisional application directly with a USPS employee using the Priority Mail Express® Post Office to Addressee service on Saturday, March 15, 2025. The USPS clerk enters \"March 15, 2025\" as the \"date accepted\" on the mailing label, and the Priority Mail Express® mailing label number appears on the transmittal letter itemizing the papers. The Office physically receives the package on Tuesday, March 18, 2025. What filing date should the application receive?",
+    "back": "March 15, 2025, because correspondence filed in accordance with 37 CFR 1.10 is stamped with the date of deposit even if that date is a Saturday, Sunday or Federal holiday",
+    "options": [
+      "March 17, 2025, because the Office is not open for the filing of correspondence on Saturdays and the deposit date rolls forward to the next business day",
+      "March 18, 2025, because a paper is filed on the date it is actually received in the Office unless a petition under 37 CFR 1.10(c) is granted",
+      "March 15, 2025, because correspondence filed in accordance with 37 CFR 1.10 is stamped with the date of deposit even if that date is a Saturday, Sunday or Federal holiday",
+      "March 15, 2025, but only if the practitioner also files a petition under 37 CFR 1.10(c) with a true copy of the mailing label",
+      "March 18, 2025, because the benefit of the deposit date under 37 CFR 1.10 is available only for papers deposited on a day the Office is open"
+    ],
+    "correct_index": 2,
+    "source": "https://patentlawjoe.com/patent-bar/practice-questions"
+  },
+  {
+    "id": 103,
+    "mpep_chapter": "Question 3 · Exam Foundations and the Clock",
+    "topic": "Question 3 · Exam Foundations and the Clock",
+    "front": "Thursday, February 5, 2026 is the last day of a set period, and registered practitioner Diaz must get a request for a continued prosecution application (CPA) of a design application under 37 CFR 1.53(d) into the Office that day. The USPTO patent electronic filing system is unavailable to Diaz's firm that day. In accordance with the patent laws, rules and procedures as related in the MPEP, which of the following is the most appropriate action to obtain a February 5, 2026 filing date for the CPA?",
+    "back": "Transmit the CPA request to the Office by facsimile so that the complete transmission is received on February 5, 2026",
+    "options": [
+      "Deposit the CPA request in the U.S. mail as first class mail with a Certificate of Mailing under 37 CFR 1.8 dated February 5, 2026",
+      "Transmit the CPA request to the Office by facsimile so that the complete transmission is received on February 5, 2026",
+      "Deposit the CPA request in a Priority Mail Express® drop box on February 5, 2026 after the last scheduled pickup",
+      "Deposit the CPA request in the U.S. mail as first class mail and later petition under 37 CFR 1.10(e) to accord a February 5, 2026 filing date",
+      "Deposit the CPA request in the U.S. mail as first class mail with a Certificate of Transmission under 37 CFR 1.8 dated February 5, 2026"
+    ],
+    "correct_index": 1,
+    "source": "https://patentlawjoe.com/patent-bar/practice-questions"
+  },
+  {
+    "id": 104,
+    "mpep_chapter": "Question 4 · Exam Foundations and the Clock",
+    "topic": "Question 4 · Exam Foundations and the Clock",
+    "front": "Registered practitioner Chen intends to deposit several papers in the U.S. mail with a Certificate of Mailing under 37 CFR 1.8 on the last day of a set period. Consider the following papers:\n\nI. A written declaration of abandonment under 37 CFR 1.138.\nII. An amendment replying to a non-final Office action in a pending nonprovisional application.\nIII. The copy of the international application and the basic national fee needed to enter the national stage, as specified in 37 CFR 1.495(b).\n\nIn accordance with the patent laws, rules and procedures as related in the MPEP, for which paper(s) will NO benefit be given to a Certificate of Mailing?",
+    "back": "I and III",
+    "options": [
+      "I only",
+      "II only",
+      "III only",
+      "I and III",
+      "I, II and III"
+    ],
+    "correct_index": 3,
+    "source": "https://patentlawjoe.com/patent-bar/practice-questions"
+  },
+  {
+    "id": 105,
+    "mpep_chapter": "Question 5 · Exam Foundations and the Clock",
+    "topic": "Question 5 · Exam Foundations and the Clock",
+    "front": "In accordance with the patent laws, rules and procedures as related in the MPEP, which of the following statements is NOT correct regarding obtaining a filing date as of the date of mailing?",
+    "back": "Correspondence deposited in International Express Mail may be accorded the date of deposit as its filing date in the same manner as Priority Mail Express®",
+    "options": [
+      "The statutory authority for according a filing date based on the date of deposit for correspondence sent by Priority Mail Express® and received by the Office is 35 U.S.C. 21(a)",
+      "The procedure of 37 CFR 1.10 is limited to correspondence deposited in the Priority Mail Express® Post Office to Addressee service of the USPS",
+      "The \"date accepted\" on the Priority Mail Express® mailing label must be completed by the USPS, not by the applicant",
+      "Correspondence deposited in International Express Mail may be accorded the date of deposit as its filing date in the same manner as Priority Mail Express®",
+      "If the USPS deposit date cannot be determined, the correspondence will be accorded the date of receipt in the Office as the filing date"
+    ],
+    "correct_index": 3,
+    "source": "https://patentlawjoe.com/patent-bar/practice-questions"
+  },
+  {
+    "id": 106,
+    "mpep_chapter": "Question 6 · Exam Foundations and the Clock",
+    "topic": "Question 6 · Exam Foundations and the Clock",
+    "front": "A registered practitioner living in Munich, Germany must file a reply to a non-final Office action before the period for reply expires. In accordance with the patent laws, rules and procedures as related in the MPEP, which of the following statements is most accurate?",
+    "back": "The Certificate of Mailing procedure does not apply to papers mailed in a foreign country, but a Certificate of Transmission may be used for a facsimile transmission or a transmission via the USPTO patent electronic filing system from a foreign country",
+    "options": [
+      "Depositing the reply with the German postal service with a Certificate of Mailing under 37 CFR 1.8 will make the reply timely as of the certificate date",
+      "The Certificate of Mailing procedure does not apply to papers mailed in a foreign country, but a Certificate of Transmission may be used for a facsimile transmission or a transmission via the USPTO patent electronic filing system from a foreign country",
+      "Neither the Certificate of Mailing nor the Certificate of Transmission procedure is available to a person transmitting correspondence from outside the United States",
+      "A Certificate of Transmission signed abroad is effective only if the practitioner also files a duplicate copy under 37 CFR 1.8(b) within one month",
+      "Correspondence transmitted from a foreign country may obtain the benefit of 37 CFR 1.8 only if it is also deposited as Priority Mail Express® under 37 CFR 1.10"
+    ],
+    "correct_index": 1,
+    "source": "https://patentlawjoe.com/patent-bar/practice-questions"
+  },
+  {
+    "id": 107,
+    "mpep_chapter": "Question 7 · Exam Foundations and the Clock",
+    "topic": "Question 7 · Exam Foundations and the Clock",
+    "front": "A practitioner completes a facsimile transmission of a paper to the USPTO on Saturday, October 11, 2025. The paper has no certificate of transmission. A second, unrelated paper is submitted via the USPTO patent electronic filing system and is received in the Office on that same Saturday, October 11, 2025, in Eastern Time. In accordance with the patent laws, rules and procedures as related in the MPEP, what receipt dates will the Office accord?",
+    "back": "The facsimile paper will be stamped Tuesday, October 14, 2025 and the electronically filed paper Saturday, October 11, 2025",
+    "options": [
+      "The facsimile paper will be stamped Tuesday, October 14, 2025 and the electronically filed paper Saturday, October 11, 2025",
+      "Both papers will be accorded a receipt date of Saturday, October 11, 2025",
+      "Both papers will be accorded a receipt date of Tuesday, October 14, 2025",
+      "The facsimile paper will be stamped Monday, October 13, 2025 and the electronically filed paper Saturday, October 11, 2025",
+      "The facsimile paper will be stamped Saturday, October 11, 2025 and the electronically filed paper Tuesday, October 14, 2025"
+    ],
+    "correct_index": 0,
+    "source": "https://patentlawjoe.com/patent-bar/practice-questions"
+  },
+  {
+    "id": 108,
+    "mpep_chapter": "Question 8 · Exam Foundations and the Clock",
+    "topic": "Question 8 · Exam Foundations and the Clock",
+    "front": "A practitioner deposited an appeal brief with a USPS employee using Priority Mail Express® Post Office to Addressee service, but did not place the Priority Mail Express® mailing label number on the brief or on any attached paper before mailing. The Office never received the brief. The practitioner promptly files a petition under 37 CFR 1.10(e) with a copy of the brief, the returned postcard receipt, a copy of the mailing label showing the \"date accepted,\" and the required statement. In accordance with the MPEP, what is the most likely outcome?",
+    "back": "The petition will be denied, because relief will not be granted under 37 CFR 1.10(e) if the mailing label number did not appear on the correspondence as originally filed, even if the other requirements are satisfied",
+    "options": [
+      "The petition will be granted, because a returned postcard receipt is convincing evidence of the contents and date of the deposit",
+      "The petition will be granted, because 37 CFR 1.10(b) does not require the mailing label number to be placed on the correspondence",
+      "The petition will be denied, but the requirement may be waived under 37 CFR 1.183 upon a showing that the omission was inadvertent",
+      "The petition will be granted if the practitioner maintained a Priority Mail Express® log book entry made within one business day of deposit",
+      "The petition will be denied, because relief will not be granted under 37 CFR 1.10(e) if the mailing label number did not appear on the correspondence as originally filed, even if the other requirements are satisfied"
+    ],
+    "correct_index": 4,
+    "source": "https://patentlawjoe.com/patent-bar/practice-questions"
+  },
+  {
+    "id": 109,
+    "mpep_chapter": "Question 9 · Exam Foundations and the Clock",
+    "topic": "Question 9 · Exam Foundations and the Clock",
+    "front": "On Monday, March 9, 2026, the last day of the period for reply, registered practitioner Kim handed a reply to a USPS employee at a Post Office counter before the last scheduled pickup for that day. The reply was sent by Priority Mail Express® Post Office to Addressee service, properly addressed under 37 CFR 1.1(a) with sufficient postage, and the Priority Mail Express® label number was written on the reply before mailing. The USPS employee failed to enter any \"date accepted\" on the label, and there is no other official USPS notation of the deposit date. The Office received the reply on Wednesday, March 11, 2026 and gave it that date as its filing date. In accordance with the patent laws, rules and procedures as related in the MPEP, which of the following is the most appropriate action for Kim to have the reply treated as timely?",
+    "back": "Promptly petition under 37 CFR 1.10(d), including a showing that the reply was deposited on March 9, 2026 before the last scheduled pickup, corroborated by evidence from the USPS or evidence that came into being after deposit and within one business day of deposit",
+    "options": [
+      "Promptly petition under 37 CFR 1.10(c), including a true copy of the Priority Mail Express® mailing label, to accord the reply a filing date as of the \"date accepted\" on the label",
+      "Promptly petition under 37 CFR 1.10(e), because Priority Mail Express® correspondence that lacks a \"date accepted\" is treated as not received by the Office",
+      "Promptly petition under 37 CFR 1.10(d), including a showing that the reply was deposited on March 9, 2026 before the last scheduled pickup, corroborated by evidence from the USPS or evidence that came into being after deposit and within one business day of deposit",
+      "Promptly file a statement under 37 CFR 1.8(b) attesting on a personal knowledge basis that the reply was mailed on March 9, 2026",
+      "Promptly petition under 37 CFR 1.10(d), including a showing of the March 9, 2026 deposit corroborated only by a declaration Kim signed on Wednesday, March 25, 2026"
+    ],
+    "correct_index": 2,
+    "source": "https://patentlawjoe.com/patent-bar/practice-questions"
+  },
+  {
+    "id": 110,
+    "mpep_chapter": "Question 10 · Exam Foundations and the Clock",
+    "topic": "Question 10 · Exam Foundations and the Clock",
+    "front": "A registered practitioner deposited a reply in a Priority Mail Express® drop box before the last scheduled pickup on Monday, May 12, 2025, but the USPS entered a \"date accepted\" of Tuesday, May 13, 2025. The practitioner wishes to petition under 37 CFR 1.10(d) for a filing date of May 12, 2025. In accordance with the patent laws, rules and procedures as related in the MPEP, which of the following must accompany or be shown in the petition?\n\nI. That the petition is filed promptly after the person becomes aware that the Office has accorded, or will accord, a filing date based upon an incorrect entry by the USPS.\nII. That the number of the Priority Mail Express® mailing label was placed on the papers constituting the correspondence prior to the original mailing.\nIII. A showing that the correspondence was deposited prior to the last scheduled pickup on the requested filing date, corroborated by evidence from the USPS or by evidence that came into being after deposit and within one business day of the deposit.",
+    "back": "I, II and III",
+    "options": [
+      "I only",
+      "I and II only",
+      "II and III only",
+      "I, II and III",
+      "III only"
+    ],
+    "correct_index": 3,
+    "source": "https://patentlawjoe.com/patent-bar/practice-questions"
+  },
+  {
+    "id": 111,
+    "mpep_chapter": "Question 11 · Exam Foundations and the Clock",
+    "topic": "Question 11 · Exam Foundations and the Clock",
+    "front": "In accordance with the patent laws, rules and procedures as related in the MPEP, which of the following papers would NOT get the benefit of 37 CFR 1.8 if it were deposited in the U.S. mail, as first class mail, with a proper Certificate of Mailing on the last day of the applicable period?",
+    "back": "A written declaration of abandonment under 37 CFR 1.138",
+    "options": [
+      "A reply to a final Office action in a pending nonprovisional application",
+      "A Notice of Appeal with the appeal fee in a pending nonprovisional application",
+      "The issue fee payment and fee transmittal sent in response to a Notice of Allowance and Fee(s) Due",
+      "A written declaration of abandonment under 37 CFR 1.138",
+      "A reply to a Notice to File Missing Parts supplying the inventor's oath and required fees in a nonprovisional application that already has a filing date"
+    ],
+    "correct_index": 3,
+    "source": "https://patentlawjoe.com/patent-bar/practice-questions"
+  },
+  {
+    "id": 112,
+    "mpep_chapter": "Question 12 · Exam Foundations and the Clock",
+    "topic": "Question 12 · Exam Foundations and the Clock",
+    "front": "In accordance with the patent laws, rules and procedures as related in the MPEP, which of the following statements is correct concerning filing routes for patent correspondence?",
+    "back": "A request for a continued prosecution application under 37 CFR 1.53(d) in a design application may be transmitted by facsimile, but it is not entitled to the benefit of a Certificate of Transmission",
+    "options": [
+      "A new patent application may be transmitted to the Office by facsimile if accompanied by a Certificate of Transmission under 37 CFR 1.8",
+      "A request for a continued prosecution application under 37 CFR 1.53(d) in a design application may be transmitted by facsimile, but it is not entitled to the benefit of a Certificate of Transmission",
+      "An application sent by first class mail is accorded the date of deposit with the USPS as its filing date if the delay in delivery was unforeseeable",
+      "Priority Mail Express® sent to the Office using the 'Hold for Pickup' service option is accorded the date of deposit because the Office retrieves such mail daily",
+      "Because the Office does not pick up mail, correspondence deposited in a mailbox for first class mail can never be used when the post office is closed due to an emergency"
+    ],
+    "correct_index": 1,
+    "source": "https://patentlawjoe.com/patent-bar/practice-questions"
+  },
+  {
+    "id": 113,
+    "mpep_chapter": "Question 13 · Exam Foundations and the Clock",
+    "topic": "Question 13 · Exam Foundations and the Clock",
+    "front": "An Office action mailed Monday, February 24, 2025 set a three-month shortened statutory period for reply. The practitioner did not obtain an extension of time. She deposited the reply in the U.S. mail as first class mail with sufficient postage, properly addressed, and included a Certificate of Mailing. In accordance with the patent laws, rules and procedures as related in the MPEP, what is the latest date that may appear on the Certificate of Mailing for the reply to be timely without an extension of time?",
+    "back": "May 27, 2025",
+    "options": [
+      "May 27, 2025",
+      "May 23, 2025",
+      "May 24, 2025",
+      "May 25, 2025",
+      "May 26, 2025"
+    ],
+    "correct_index": 0,
+    "source": "https://patentlawjoe.com/patent-bar/practice-questions"
+  },
+  {
+    "id": 114,
+    "mpep_chapter": "Question 14 · Exam Foundations and the Clock",
+    "topic": "Question 14 · Exam Foundations and the Clock",
+    "front": "A practitioner puts three items in a single envelope addressed to the Commissioner for Patents: a reply to an Office action in Application A, a Notice of Appeal in Application B, and a check for the appeal fee. She signs one Certificate of Mailing, placed on the reply in Application A. There is no cover or transmittal letter. All papers arrive after the periods for reply have expired. In accordance with the patent laws, rules and procedures as related in the MPEP, which statement is most accurate?",
+    "back": "Each paper must have its own certification as a part thereof or attached thereto; the Notice of Appeal in Application B does not get the benefit of 37 CFR 1.8, and the check requires no certification",
+    "options": [
+      "All papers in the envelope get the benefit of the single certificate because they were deposited together on the certificate date",
+      "Each paper must have its own certification as a part thereof or attached thereto; the Notice of Appeal in Application B does not get the benefit of 37 CFR 1.8, and the check requires no certification",
+      "Each paper, including the check, must bear its own certification, so neither the Notice of Appeal nor the appeal fee is timely",
+      "A single certificate suffices if the envelope also contains a cover letter, whether or not the letter itemizes and identifies the papers",
+      "Only papers directed to different areas of the Office require separate certifications; papers in different applications sent to the same area do not"
+    ],
+    "correct_index": 1,
+    "source": "https://patentlawjoe.com/patent-bar/practice-questions"
+  },
+  {
+    "id": 115,
+    "mpep_chapter": "Question 15 · Exam Foundations and the Clock",
+    "topic": "Question 15 · Exam Foundations and the Clock",
+    "front": "On Tuesday, February 10, 2026, a law firm employee takes a completed reply to a post office, intending to mail it by Priority Mail Express® Post Office to Addressee service with sufficient postage and proper addressing. The USPS clerk refuses to accept it because of an interruption in Priority Mail Express® service. In accordance with the patent laws, rules and procedures as related in the MPEP, under which provision should the firm petition the Director to consider the correspondence filed on February 10, 2026?",
+    "back": "37 CFR 1.10(h)",
+    "options": [
+      "37 CFR 1.10(e)",
+      "37 CFR 1.10(g)",
+      "37 CFR 1.10(h)",
+      "37 CFR 1.10(i)",
+      "37 CFR 1.10(c)"
+    ],
+    "correct_index": 2,
+    "source": "https://patentlawjoe.com/patent-bar/practice-questions"
+  },
+  {
+    "id": 116,
+    "mpep_chapter": "Question 16 · Exam Foundations and the Clock",
+    "topic": "Question 16 · Exam Foundations and the Clock",
+    "front": "The Director has published in the Official Gazette and on the USPTO website a notice designating an interruption in Priority Mail Express® service. Practitioner Hall was unable to deposit a response with the USPS because of that designated interruption. Consider the following items:\n\nI. A statement establishing, to the satisfaction of the Director, that the correspondence would have been deposited with the USPS but for the designated interruption, and that the correspondence or copy is the original or a true copy of the correspondence originally attempted to be deposited on the requested filing date.\nII. A copy of the Priority Mail Express® mailing label showing the \"date accepted.\"\nIII. A petition filed in a manner designated by the Director promptly after Hall became aware of the designated interruption or emergency.\n\nIn accordance with the patent laws, rules and procedures as related in the MPEP, which item(s) must be included in, or describe, a petition under 37 CFR 1.10(i)?",
+    "back": "I and III",
+    "options": [
+      "I only",
+      "III only",
+      "I and III",
+      "II and III",
+      "I, II and III"
+    ],
+    "correct_index": 2,
+    "source": "https://patentlawjoe.com/patent-bar/practice-questions"
+  },
+  {
+    "id": 117,
+    "mpep_chapter": "Question 17 · Exam Foundations and the Clock",
+    "topic": "Question 17 · Exam Foundations and the Clock",
+    "front": "Registered practitioner Okafor routinely files replies by the Priority Mail Express® Post Office to Addressee service of the USPS, with each reply properly addressed under 37 CFR 1.1(a), bearing sufficient postage, and bearing the Priority Mail Express® mailing label number. In accordance with the patent laws, rules and procedures as related in the MPEP, which of the following statements is NOT in accordance with the petition procedures of 37 CFR 1.10?",
+    "back": "If Okafor cannot deposit a reply because the Post Office facility closed early and no drop box is available, and the Director has designated no interruption or emergency, Okafor may petition under 37 CFR 1.10(h) to have the reply considered filed on the date of the attempted deposit",
+    "options": [
+      "If the USPS returns a deposited reply because of an interruption or emergency in Priority Mail Express® service, Okafor may petition under 37 CFR 1.10(g), including a copy of the mailing label showing the 'date accepted'",
+      "If a USPS employee refuses a reply because of an interruption or emergency in Priority Mail Express® service, Okafor may petition under 37 CFR 1.10(h), including a statement by the person who attempted the deposit",
+      "If a reply cannot be deposited because of an interruption or emergency in Priority Mail Express® service designated by the Director, Okafor may petition under 37 CFR 1.10(i) in the manner designated by the Director",
+      "If Okafor cannot deposit a reply because the Post Office facility closed early and no drop box is available, and the Director has designated no interruption or emergency, Okafor may petition under 37 CFR 1.10(h) to have the reply considered filed on the date of the attempted deposit",
+      "If the USPS returns a deposited reply because it included insufficient payment for the Priority Mail Express® service, the petition procedure of 37 CFR 1.10(g) is not available"
+    ],
+    "correct_index": 3,
+    "source": "https://patentlawjoe.com/patent-bar/practice-questions"
+  },
+  {
+    "id": 118,
+    "mpep_chapter": "Question 18 · Who May Practice: Registration, Representation and Ethics",
+    "topic": "Question 18 · Who May Practice: Registration, Representation and Ethics",
+    "front": "On Monday, 6 October 2025, client Weller tells registered practitioner Duarte that the claimed invention was placed on sale more than a year before the application's filing date. Weller asks Duarte to prepare and file a declaration that Duarte knows would falsely state that the first offer for sale occurred later. Weller says he will find another attorney if Duarte refuses. What is the most appropriate response under the USPTO Rules of Professional Conduct?",
+    "back": "Duarte must refuse to prepare the declaration, but may discuss with Weller the legal consequences of the proposed course of conduct and may counsel Weller in a good-faith effort to determine the validity, scope, meaning or application of the on-sale provisions",
+    "options": [
+      "Duarte may prepare the declaration because 37 CFR 11.102(a) requires a practitioner to abide by the client's decisions concerning the objectives of the representation",
+      "Duarte must prepare the declaration but must simultaneously disclose the true sale date to the Office under 37 CFR 11.106(c), thereby curing the conflict",
+      "Duarte may prepare the declaration if Weller gives informed consent, confirmed in writing, after being advised of the desirability of seeking independent legal counsel",
+      "Duarte must refuse and is required to reveal the proposed conduct to the client's competitors to prevent substantial injury to their financial interests",
+      "Duarte must refuse to prepare the declaration, but may discuss with Weller the legal consequences of the proposed course of conduct and may counsel Weller in a good-faith effort to determine the validity, scope, meaning or application of the on-sale provisions"
+    ],
+    "correct_index": 4,
+    "source": "https://patentlawjoe.com/patent-bar/practice-questions"
+  },
+  {
+    "id": 119,
+    "mpep_chapter": "Question 19 · Who May Practice: Registration, Representation and Ethics",
+    "topic": "Question 19 · Who May Practice: Registration, Representation and Ethics",
+    "front": "Practitioner Okoye has determined that a proposed new representation would involve a concurrent conflict of interest under 37 CFR 11.107(a). Which of the following must be satisfied before Okoye may nevertheless undertake the representation?\n\nI. Okoye reasonably believes that she will be able to provide competent and diligent representation to each affected client.\nII. The representation does not involve the assertion of a claim by one client against another client represented by Okoye in the same litigation or other proceeding before a tribunal.\nIII. Each affected client gives informed consent, confirmed in writing.",
+    "back": "I, II and III",
+    "options": [
+      "I only",
+      "I and III only",
+      "II and III only",
+      "I, II and III",
+      "III only"
+    ],
+    "correct_index": 3,
+    "source": "https://patentlawjoe.com/patent-bar/practice-questions"
+  },
+  {
+    "id": 120,
+    "mpep_chapter": "Question 20 · Who May Practice: Registration, Representation and Ethics",
+    "topic": "Question 20 · Who May Practice: Registration, Representation and Ethics",
+    "front": "Registered practitioner Halvorsen is approached by Pratt, an independent inventor with limited funds. Pratt asks Halvorsen to prepare and file a provisional application only, and states that Pratt will decide later whether to hire counsel for the non-provisional filing and prosecution. Halvorsen believes this arrangement is sensible given Pratt's budget and the simplicity of the disclosure. In accordance with the USPTO Rules of Professional Conduct, which of the following statements is most accurate?",
+    "back": "Halvorsen may limit the scope of the representation to preparation and filing of the provisional application if the limitation is reasonable under the circumstances and Pratt gives informed consent.",
+    "options": [
+      "Halvorsen may limit the scope of the representation to preparation and filing of the provisional application if the limitation is reasonable under the circumstances and Pratt gives informed consent.",
+      "Halvorsen may not limit the scope of the representation, because a practitioner must abide by the client's decisions concerning the objectives of the representation and must pursue those objectives to completion.",
+      "Halvorsen may limit the scope of the representation only if the limitation is set out in a writing signed by Pratt and Pratt is advised in writing of the desirability of seeking independent legal counsel about the limitation.",
+      "Halvorsen may limit the scope of the representation only if Halvorsen first obtains approval of the limitation from the Office of Enrollment and Discipline.",
+      "Halvorsen may limit the scope of the representation only if Halvorsen reduces the fee in proportion to the services omitted and confirms the reduction in writing."
+    ],
+    "correct_index": 0,
+    "source": "https://patentlawjoe.com/patent-bar/practice-questions"
+  },
+  {
+    "id": 121,
+    "mpep_chapter": "Question 21 · Who May Practice: Registration, Representation and Ethics",
+    "topic": "Question 21 · Who May Practice: Registration, Representation and Ethics",
+    "front": "In accordance with the USPTO Rules of Professional Conduct, which of the following is NOT a circumstance in which a practitioner may reveal information relating to the representation of a client without the client's informed consent?",
+    "back": "To the extent the practitioner believes disclosure will persuade the client to abandon a continuing application that the practitioner considers unlikely to issue",
+    "options": [
+      "To the extent reasonably necessary to prevent the client from engaging in inequitable conduct before the Office in furtherance of which the client is using the practitioner's services",
+      "To the extent reasonably necessary to secure legal advice about the practitioner's own compliance with the USPTO Rules of Professional Conduct",
+      "To the extent reasonably necessary to respond to allegations in a proceeding concerning the practitioner's representation of the client",
+      "To the extent reasonably necessary to prevent, mitigate or rectify substantial injury to the financial interests of another that has resulted from the client's crime or fraud in furtherance of which the client used the practitioner's services",
+      "To the extent the practitioner believes disclosure will persuade the client to abandon a continuing application that the practitioner considers unlikely to issue"
+    ],
+    "correct_index": 4,
+    "source": "https://patentlawjoe.com/patent-bar/practice-questions"
+  },
+  {
+    "id": 122,
+    "mpep_chapter": "Question 22 · Who May Practice: Registration, Representation and Ethics",
+    "topic": "Question 22 · Who May Practice: Registration, Representation and Ethics",
+    "front": "Registered practitioner Tan maintained a client trust account and other client property in connection with her representation of client Grayson. The representation terminated on Friday, 15 March 2024. In accordance with the USPTO Rules of Professional Conduct, for how long must Tan preserve the complete records of those account funds and other property?",
+    "back": "Until at least 15 March 2029, five years after termination of the representation.",
+    "options": [
+      "Until at least 15 March 2029, five years after termination of the representation.",
+      "Until at least 15 March 2027, three years after termination of the representation.",
+      "Until at least 15 March 2031, seven years after termination of the representation.",
+      "For five years measured from the date each record was created, so that records made before March 2024 may be destroyed earlier.",
+      "Until the final fee statement is rendered and any disputed funds are distributed, after which no minimum retention period applies."
+    ],
+    "correct_index": 0,
+    "source": "https://patentlawjoe.com/patent-bar/practice-questions"
+  },
+  {
+    "id": 123,
+    "mpep_chapter": "Question 23 · Who May Practice: Registration, Representation and Ethics",
+    "topic": "Question 23 · Who May Practice: Registration, Representation and Ethics",
+    "front": "In accordance with 37 CFR 11.705, which of the following is proper?",
+    "back": "A solo registered patent attorney in private practice uses the trade name \"Cascade Patent Works\" on her letterhead, where the name implies no connection with a government agency or with a public or charitable legal services organization and is not otherwise misleading",
+    "options": [
+      "A solo registered patent attorney in private practice uses the trade name \"Cascade Patent Works\" on her letterhead, where the name implies no connection with a government agency or with a public or charitable legal services organization and is not otherwise misleading",
+      "A firm continues to include the name of a partner in the firm name and on its letterhead throughout the four years during which that partner, having been appointed to a state public office, does not actively and regularly practice with the firm",
+      "A firm practices under the trade name \"United States Patent Advisory Bureau\" to convey its concentration in Office practice",
+      "A firm uses the trade name \"Inventors' Free Patent Aid Society\" although it is a for-profit private firm charging market rates",
+      "A firm letterhead states that the firm's practitioners are \"certified patent specialists\" without naming any certifying organization"
+    ],
+    "correct_index": 0,
+    "source": "https://patentlawjoe.com/patent-bar/practice-questions"
+  },
+  {
+    "id": 124,
+    "mpep_chapter": "Question 24 · Who May Practice: Registration, Representation and Ethics",
+    "topic": "Question 24 · Who May Practice: Registration, Representation and Ethics",
+    "front": "Registered practitioner Iyer is retained by Helio Devices, Inc. to prosecute and license its patent portfolio, and Helio's vice-president of engineering is her designated contact. On Monday, 10 February 2025, the vice-president instructs Iyer to draft an exclusive license of Helio's most valuable patents, at a nominal royalty, to a company Iyer discovers the vice-president secretly owns. The deal violates the vice-president's legal obligations to Helio and is likely to cause Helio substantial injury. The vice-president refuses to abandon it. What is the most appropriate action for Iyer under the USPTO Rules of Professional Conduct?",
+    "back": "Iyer shall proceed as is reasonably necessary in the best interest of Helio and, unless she reasonably believes it is not necessary in Helio's best interest, shall refer the matter to higher authority in the organization, including if warranted the highest authority that can act for Helio",
+    "options": [
+      "Iyer shall proceed as is reasonably necessary in the best interest of Helio and, unless she reasonably believes it is not necessary in Helio's best interest, shall refer the matter to higher authority in the organization, including if warranted the highest authority that can act for Helio",
+      "Iyer must immediately report the vice-president's conduct to the Office of Enrollment and Discipline, because a practitioner may never conceal a violation of law by a client's employee",
+      "Iyer must keep the information confidential from Helio's board of directors, because the vice-president is her designated contact and she therefore represents him as well as the organization",
+      "Iyer must immediately withdraw and take no further action, because a practitioner may not act contrary to the instructions of an officer who is the client's duly authorized contact",
+      "Iyer may immediately reveal the proposed license to the public and to the licensee's competitors under 37 CFR 11.113(c), because the conduct is likely to result in substantial injury to Helio"
+    ],
+    "correct_index": 0,
+    "source": "https://patentlawjoe.com/patent-bar/practice-questions"
+  },
+  {
+    "id": 125,
+    "mpep_chapter": "Question 25 · Who May Practice: Registration, Representation and Ethics",
+    "topic": "Question 25 · Who May Practice: Registration, Representation and Ethics",
+    "front": "Registered practitioner Alcott, a solo practitioner, wishes to divide the fee for prosecuting a client's application with registered practitioner Bhatt, who is not in Alcott's firm. Which of the following must be satisfied for the fee division to be proper?\n\nI. The division is in proportion to the services performed by each practitioner, or each practitioner assumes joint responsibility for the representation.\nII. The client agrees to the arrangement, including the share each practitioner will receive, and the agreement is confirmed in writing.\nIII. The total fee is reasonable.",
+    "back": "I, II and III",
+    "options": [
+      "I only",
+      "III only",
+      "I and III only",
+      "II and III only",
+      "I, II and III"
+    ],
+    "correct_index": 4,
+    "source": "https://patentlawjoe.com/patent-bar/practice-questions"
+  },
+  {
+    "id": 126,
+    "mpep_chapter": "Question 26 · Who May Practice: Registration, Representation and Ethics",
+    "topic": "Question 26 · Who May Practice: Registration, Representation and Ethics",
+    "front": "Practitioner Sandoval is serving as a law clerk to an administrative judge and is participating personally and substantially in a particular matter. On Monday, 2 March 2026, a firm that represents one of the parties in that matter invites Sandoval to interview for an associate position. Which of the following is in accordance with the USPTO Rules of Professional Conduct?",
+    "back": "Sandoval may negotiate for employment with that firm, but only after she has notified the judge for whom she is clerking",
+    "options": [
+      "Sandoval may not negotiate for employment with that firm under any circumstances while the matter is pending, and may do so only after the matter is finally concluded",
+      "Sandoval may negotiate for employment with the firm without any notification, because the prohibition on negotiating employment applies only to judges and other adjudicative officers themselves",
+      "Sandoval may negotiate for employment with the firm only if all parties to the proceeding give informed consent, confirmed in writing",
+      "Sandoval may negotiate for employment with that firm, but only after she has notified the judge for whom she is clerking",
+      "Sandoval may negotiate for employment with the firm only if she is first timely screened from any participation in the matter and apportioned no part of any fee"
+    ],
+    "correct_index": 3,
+    "source": "https://patentlawjoe.com/patent-bar/practice-questions"
+  },
+  {
+    "id": 127,
+    "mpep_chapter": "Question 27 · Who May Practice: Registration, Representation and Ethics",
+    "topic": "Question 27 · Who May Practice: Registration, Representation and Ethics",
+    "front": "In accordance with the patent laws, rules and procedures as related in the MPEP, which of the following practices regarding a practitioner's client trust account is NOT permitted?",
+    "back": "Making withdrawals from the client trust account by check payable to cash, provided the practitioner separately records the purpose of each such withdrawal",
+    "options": [
+      "Depositing the practitioner's own funds into the client trust account solely to pay bank service charges on that account, in an amount necessary for that purpose",
+      "Making withdrawals from the client trust account by check payable to cash, provided the practitioner separately records the purpose of each such withdrawal",
+      "Depositing legal fees and expenses paid in advance into the client trust account and withdrawing them only as fees are earned or expenses are incurred",
+      "Keeping complete records of client trust account funds and other property and preserving them for five years after termination of the representation",
+      "Keeping property separate when two or more persons claim an interest in it until the dispute is resolved, while promptly distributing the portions not in dispute"
+    ],
+    "correct_index": 1,
+    "source": "https://patentlawjoe.com/patent-bar/practice-questions"
+  },
+  {
+    "id": 128,
+    "mpep_chapter": "Question 28 · Who May Practice: Registration, Representation and Ethics",
+    "topic": "Question 28 · Who May Practice: Registration, Representation and Ethics",
+    "front": "Registered practitioner Devane is selling her entire patent prosecution practice, including good will, to another firm. She complies with all of the conditions of 37 CFR 11.117 and gives each client written notice of the proposed sale, the client's right to retain other counsel or take possession of the file, and the presumption of consent. Client Halloran actually receives the written notice on Tuesday, 8 April 2025. Under 37 CFR 11.117, through what date may Halloran object or take other action before consent to the transfer of his file will be presumed?",
+    "back": "Monday, 7 July 2025, ninety days after receipt of the notice",
+    "options": [
+      "Tuesday, 8 July 2025, three months after receipt of the notice",
+      "Thursday, 8 May 2025, thirty days after receipt of the notice",
+      "Wednesday, 8 October 2025, six months after receipt of the notice",
+      "Monday, 7 July 2025, ninety days after receipt of the notice",
+      "Wednesday, 9 April 2025, because consent is presumed unless the client objects immediately upon receipt"
+    ],
+    "correct_index": 3,
+    "source": "https://patentlawjoe.com/patent-bar/practice-questions"
+  },
+  {
+    "id": 129,
+    "mpep_chapter": "Question 29 · Who May Practice: Registration, Representation and Ethics",
+    "topic": "Question 29 · Who May Practice: Registration, Representation and Ethics",
+    "front": "Registered practitioner Marchetti wants to increase her patent prosecution business. In accordance with 37 CFR 11.702, which of the following is permissible?",
+    "back": "Marchetti enters a non-exclusive reciprocal referral agreement with a non-practitioner professional under which each refers clients to the other, and informs her clients of the existence and nature of the agreement",
+    "options": [
+      "Marchetti pays a licensing consultant a $500 bounty for each new client the consultant sends to her, and does not mention the arrangement to the clients",
+      "Marchetti enters a non-exclusive reciprocal referral agreement with a non-practitioner professional under which each refers clients to the other, and informs her clients of the existence and nature of the agreement",
+      "Marchetti places an electronic advertisement that omits the name and office address of any practitioner or firm responsible for its content, so that inquiries all route through a toll-free number",
+      "Marchetti gives a former client a discount on future services in exchange for the client's promise to recommend Marchetti to at least three companies",
+      "Marchetti agrees to refer all of her trademark work exclusively to a particular attorney in exchange for that attorney referring all patent work exclusively to her, without telling clients of the arrangement"
+    ],
+    "correct_index": 1,
+    "source": "https://patentlawjoe.com/patent-bar/practice-questions"
+  },
+  {
+    "id": 130,
+    "mpep_chapter": "Question 30 · Who May Practice: Registration, Representation and Ethics",
+    "topic": "Question 30 · Who May Practice: Registration, Representation and Ethics",
+    "front": "Client Barrow has not paid registered practitioner Feld's invoices for six months. On Monday, 12 May 2025, Feld gave Barrow written warning that Feld would withdraw unless the outstanding fees were paid; Barrow did not pay. Feld properly withdraws. Barrow had earlier paid a $4,000 advance against future fees, of which $1,500 has been earned. What is the most appropriate action for Feld upon termination of the representation?",
+    "back": "Give Barrow reasonable notice, allow time for employment of other counsel, surrender the papers and property to which Barrow is entitled, and refund the $2,500 of the advance payment that has not been earned.",
+    "options": [
+      "Retain the entire $4,000 advance as liquidated damages for the unpaid invoices, and surrender the client file only after all outstanding invoices are paid in full.",
+      "Give Barrow reasonable notice, allow time for employment of other counsel, surrender the papers and property to which Barrow is entitled, and refund the $2,500 of the advance payment that has not been earned.",
+      "Refund the entire $4,000 advance, since a practitioner who withdraws before completion of the matter may not retain any portion of an advance payment.",
+      "Withhold the client file and the unearned $2,500 until Barrow executes a written release of any malpractice claim arising from the withdrawal.",
+      "Take no steps beyond notifying the Office of the withdrawal, since the withdrawal was caused by Barrow's own failure to fulfill an obligation to Feld."
+    ],
+    "correct_index": 1,
+    "source": "https://patentlawjoe.com/patent-bar/practice-questions"
+  },
+  {
+    "id": 131,
+    "mpep_chapter": "Question 31 · Who May Practice: Registration, Representation and Ethics",
+    "topic": "Question 31 · Who May Practice: Registration, Representation and Ethics",
+    "front": "Registered practitioner Omar Reyes failed to comply with the requirements of 37 CFR 11.11(a)(2). The OED Director published and sent him a notice under 37 CFR 11.11(b)(1) advising him of the noncompliance and demanding compliance and payment of the delinquency fee. Mr. Reyes did nothing, and the OED Director published and sent him a notice to show cause why he should not be administratively suspended. Consider the following statements:\n\nI. Mr. Reyes was required to comply with the requirements specified in the first notice, including payment of the delinquency fee, within 60 days after the date of that notice.\n\nII. Mr. Reyes is allowed 30 days from the date of the notice to show cause to file a response with the USPTO Director, and must serve the OED Director with a copy of the response at the time it is filed.\n\nIII. If the USPTO Director enters an order administratively suspending him, Mr. Reyes may seek a stay of the suspension during the pendency of review of that decision.\n\nIn accordance with the patent laws, rules and procedures as related in the MPEP, which of the statements is or are correct?",
+    "back": "I and II",
+    "options": [
+      "I only",
+      "II only",
+      "I and II",
+      "II and III",
+      "I, II and III"
+    ],
+    "correct_index": 2,
+    "source": "https://patentlawjoe.com/patent-bar/practice-questions"
+  },
+  {
+    "id": 132,
+    "mpep_chapter": "Question 32 · Who May Practice: Registration, Representation and Ethics",
+    "topic": "Question 32 · Who May Practice: Registration, Representation and Ethics",
+    "front": "Registered practitioner Marsh failed to respond to an Office action and the application went abandoned. Former client Nevins, who is not represented by any other counsel, threatens a malpractice claim, and Marsh wants to settle it with a cash payment in exchange for a release. Separately, Marsh proposes to add a clause to all future engagement letters capping her malpractice liability. In accordance with the USPTO Rules of Professional Conduct, which of the following is correct?",
+    "back": "Marsh may settle with Nevins only if Nevins is advised in writing of the desirability of seeking, and is given a reasonable opportunity to seek, the advice of independent legal counsel; and Marsh may include a prospective liability cap only if the client is independently represented in making that agreement.",
+    "options": [
+      "Marsh may settle with Nevins only if Nevins is advised in writing of the desirability of seeking, and is given a reasonable opportunity to seek, the advice of independent legal counsel; and Marsh may include a prospective liability cap only if the client is independently represented in making that agreement.",
+      "Marsh may settle with Nevins if the settlement amount is fair and fully disclosed in writing, and may include a prospective liability cap in any engagement letter if the client gives informed consent confirmed in writing.",
+      "Marsh may not settle a potential malpractice claim with an unrepresented former client under any circumstances, but may include a prospective liability cap if the cap is reasonable.",
+      "Marsh may settle with Nevins without condition because the representation has already terminated, but may never make an agreement prospectively limiting liability to a client for malpractice.",
+      "Marsh may settle with Nevins and include a prospective liability cap, provided Marsh first reports the missed deadline to the Office of Enrollment and Discipline."
+    ],
+    "correct_index": 0,
+    "source": "https://patentlawjoe.com/patent-bar/practice-questions"
+  },
+  {
+    "id": 133,
+    "mpep_chapter": "Question 33 · Who May Practice: Registration, Representation and Ethics",
+    "topic": "Question 33 · Who May Practice: Registration, Representation and Ethics",
+    "front": "In accordance with the patent laws, rules and procedures as related in the MPEP, which of the following practitioner practices is NOT in accordance with the USPTO Rules of Professional Conduct governing communication with a client?",
+    "back": "A practitioner receives a final Office action and, so as to present the client with a complete recommendation, waits until a response strategy has been fully developed three months later before informing the client that the claims were finally rejected.",
+    "options": [
+      "A practitioner reasonably consults with the client about the means by which the client's objectives are to be accomplished.",
+      "A practitioner receives a final Office action and, so as to present the client with a complete recommendation, waits until a response strategy has been fully developed three months later before informing the client that the claims were finally rejected.",
+      "A practitioner promptly complies with the client's reasonable requests for information about a pending application.",
+      "A practitioner explains the consequences of filing a request for continued examination versus an appeal to the extent reasonably necessary to permit the client to make an informed decision.",
+      "A practitioner consults with the client about a relevant limitation on the practitioner's conduct upon learning that the client expects assistance that the USPTO Rules of Professional Conduct do not permit."
+    ],
+    "correct_index": 1,
+    "source": "https://patentlawjoe.com/patent-bar/practice-questions"
+  },
+  {
+    "id": 134,
+    "mpep_chapter": "Question 34 · Who May Practice: Registration, Representation and Ethics",
+    "topic": "Question 34 · Who May Practice: Registration, Representation and Ethics",
+    "front": "Baker is a registered patent attorney subject to the disciplinary jurisdiction of the Office. On Wednesday, February 5, 2025, the highest court of State X suspended Baker from the practice of law. Baker notified the OED Director on time. The OED Director obtained a certified copy of the suspension order and, without authorization from the Committee on Discipline, filed a complaint with the USPTO Director based on the state suspension and asked for a notice and order. The USPTO Director issued the notice to Baker under 37 CFR 11.24(b) on Thursday, March 6, 2025. In accordance with the patent laws, rules and procedures as related in the MPEP, by what date must Baker file a response, and what must that response show?",
+    "back": "By Tuesday, April 15, 2025; Baker must establish a genuine issue of material fact, on one of the grounds listed in 37 CFR 11.24(d)(1)(i)-(iv), that imposing the identical discipline would be unwarranted.",
+    "options": [
+      "By Friday, March 7, 2025; Baker must show by a preponderance of the evidence that the State X proceeding lacked due process.",
+      "By Thursday, March 20, 2025; Baker must show that the OED Director had no authority to file the complaint without Committee on Discipline approval.",
+      "By Tuesday, April 15, 2025; Baker must establish a genuine issue of material fact, on one of the grounds listed in 37 CFR 11.24(d)(1)(i)-(iv), that imposing the identical discipline would be unwarranted.",
+      "By Monday, April 7, 2025; Baker must establish by clear and convincing evidence that reciprocal discipline should be imposed nunc pro tunc.",
+      "By Monday, May 5, 2025; Baker must file an answer to the complaint under 37 CFR 11.36 together with supporting affidavits."
+    ],
+    "correct_index": 2,
+    "source": "https://patentlawjoe.com/patent-bar/practice-questions"
+  },
+  {
+    "id": 135,
+    "mpep_chapter": "Question 35 · Building the Application: Filing Date and Parts",
+    "topic": "Question 35 · Building the Application: Filing Date and Parts",
+    "front": "A nonprovisional application was filed in 2011 (before September 16, 2012) with no application data sheet. On Wednesday, April 17, 2024, before payment of any issue fee, a registered practitioner wishes to submit an application data sheet to correct the residence of one inventor that was set forth incorrectly in the executed pre-AIA 37 CFR 1.63 declaration. In accordance with the patent laws, rules and procedures as related in the MPEP, which of the following is correct?",
+    "back": "The document must be titled \"Supplemental Application Data Sheet,\" must contain each of the seven section headings of pre-AIA 37 CFR 1.76(b) with all appropriate data, must show the changes (preferably underlining for insertions and strike-through or brackets for deletions), and must be signed",
+    "options": [
+      "Because no application data sheet was previously filed, the document must be titled simply \"Application Data Sheet\" and need contain only the applicant information section, since that is the only section being changed",
+      "The document may contain only the new or changed information, and need not be signed, because an application data sheet is bibliographic data rather than a paper filed in the application",
+      "The document must be titled \"Supplemental Application Data Sheet,\" must contain each of the seven section headings of pre-AIA 37 CFR 1.76(b) with all appropriate data, must show the changes (preferably underlining for insertions and strike-through or brackets for deletions), and must be signed",
+      "A supplemental application data sheet may not be used for this purpose; a supplemental oath or declaration under pre-AIA 37 CFR 1.67 is required to correct an inventor's residence",
+      "The document may be filed only with a petition, because supplemental application data sheets may not be submitted after the application has been filed"
+    ],
+    "correct_index": 2,
+    "source": "https://patentlawjoe.com/patent-bar/practice-questions"
+  },
+  {
+    "id": 136,
+    "mpep_chapter": "Question 36 · Building the Application: Filing Date and Parts",
+    "topic": "Question 36 · Building the Application: Filing Date and Parts",
+    "front": "In accordance with the patent laws, rules and procedures as related in the MPEP, which of the following statements about the use of Patent Law Treaty Model International Forms and the Patent Cooperation Treaty Request Form in lieu of an application data sheet is NOT correct?",
+    "back": "If a Patent Cooperation Treaty Request Form is submitted in an application under 35 U.S.C. 111, it need not be accompanied by any indication of how the applicant wishes the application to be treated, because 37 CFR 1.76(g) itself designates the application as one under 35 U.S.C. 111",
+    "options": [
+      "The requirement of 37 CFR 1.55 or 1.78 for presentation of a priority or benefit claim in an application data sheet can be satisfied by presentation of that claim in the Patent Law Treaty Model International Request Form",
+      "The requirement of 37 CFR 1.57(a) for a reference to a previously filed application in an application data sheet can be satisfied by presentation of that reference in the Patent Law Treaty Model International Request Form",
+      "Where information in an application data sheet is inconsistent with information supplied at any time in a Patent Law Treaty Model International Request Form, the information in the application data sheet governs",
+      "The requirement of 37 CFR 1.46 for presentation of the name of the applicant under 35 U.S.C. 118 in an application data sheet can be satisfied by presentation of that name in the Patent Law Treaty Model International Request for Recordation of Change in Applicant or Owner Form, as applicable",
+      "If a Patent Cooperation Treaty Request Form is submitted in an application under 35 U.S.C. 111, it need not be accompanied by any indication of how the applicant wishes the application to be treated, because 37 CFR 1.76(g) itself designates the application as one under 35 U.S.C. 111"
+    ],
+    "correct_index": 4,
+    "source": "https://patentlawjoe.com/patent-bar/practice-questions"
+  },
+  {
+    "id": 137,
+    "mpep_chapter": "Question 37 · Building the Application: Filing Date and Parts",
+    "topic": "Question 37 · Building the Application: Filing Date and Parts",
+    "front": "In accordance with the patent laws, rules and procedures as related in the MPEP, consider the following. Registered practitioner Diaz filed a nonprovisional utility application under 35 U.S.C. 111(a) for inventor Kim before September 16, 2012, so the pre-AIA rules apply. The transmittal letter named Diaz and registered practitioner Evans as representatives. Kim did not file an oath or declaration with the application, and no power of attorney was filed. The application data sheet (ADS) gives a typed correspondence address. The application transmittal gives a Customer Number associated with a different address as the correspondence address. The applicant specifically directed the Office to use each of these non-matching addresses. Months later, Kim filed an executed declaration under pre-AIA 37 CFR 1.63 that does not include any correspondence address. Which of the following statements is or are correct?\nI. The Office will use the typed correspondence address in the ADS rather than the Customer Number address in the transmittal letter.\nII. Kim's later-filed declaration does not affect the correspondence address established when the application was filed.\nIII. After Kim's declaration is filed, Evans may still change the correspondence address under pre-AIA 37 CFR 1.33(a)(1) because he was named in the transmittal papers.",
+    "back": "I and II",
+    "options": [
+      "I only",
+      "I and II",
+      "II and III",
+      "I and III",
+      "I, II and III"
+    ],
+    "correct_index": 1,
+    "source": "https://patentlawjoe.com/patent-bar/practice-questions"
+  },
+  {
+    "id": 138,
+    "mpep_chapter": "Question 38 · Building the Application: Filing Date and Parts",
+    "topic": "Question 38 · Building the Application: Filing Date and Parts",
+    "front": "On Friday, March 14, 2025, OPAP mailed a \"Notice of Omitted Items\" in a nonprovisional utility application, stating that one drawing figure referred to in the specification was missing. The practitioner believes the figure was in fact filed with the application papers. She plans to file a petition under 37 CFR 1.53(e) with the fee under 37 CFR 1.17(f) and evidence that the figure was filed, but she needs more time to gather the evidence. She obtains and pays for a one-month extension of time under 37 CFR 1.136(a). In accordance with the patent laws, rules and procedures as related in the MPEP, what is the last day on which the petition may be timely filed?",
+    "back": "Monday, June 16, 2025",
+    "options": [
+      "Monday, June 16, 2025",
+      "Wednesday, May 14, 2025",
+      "Saturday, June 14, 2025",
+      "Monday, July 14, 2025",
+      "Monday, May 19, 2025"
+    ],
+    "correct_index": 0,
+    "source": "https://patentlawjoe.com/patent-bar/practice-questions"
+  },
+  {
+    "id": 139,
+    "mpep_chapter": "Question 39 · Building the Application: Filing Date and Parts",
+    "topic": "Question 39 · Building the Application: Filing Date and Parts",
+    "front": "A nonprovisional application filed in 2011 (i.e., before September 16, 2012) was filed with an application data sheet that correctly set forth the citizenship of inventor B, together with an executed pre-AIA 37 CFR 1.63 declaration that set forth a different, incorrect citizenship for inventor B. The same papers also showed a residence for inventor B in the ADS that differs from the residence shown in the declaration; the residence in the declaration is the correct one. In accordance with the patent laws, rules and procedures as related in the MPEP, what should the practitioner do?",
+    "back": "Submit a supplemental oath or declaration under pre-AIA 37 CFR 1.67 by inventor B setting forth the correct citizenship, and a supplemental application data sheet to correct the residence captured from the ADS",
+    "options": [
+      "Submit a single supplemental application data sheet that repeats the correct citizenship and corrects the residence; no other paper is needed",
+      "Submit a supplemental oath or declaration under pre-AIA 37 CFR 1.67 by inventor B setting forth the correct citizenship, and a supplemental application data sheet to correct the residence captured from the ADS",
+      "Submit a supplemental oath or declaration under pre-AIA 37 CFR 1.67 for the citizenship; no paper is required as to the residence because the declaration governs residence information",
+      "Submit a request under 37 CFR 1.48 to correct both the citizenship and the residence of inventor B",
+      "Take no action, because under pre-AIA 37 CFR 1.76(d)(3) the oath or declaration governs both citizenship and residence, so the Office record is already correct"
+    ],
+    "correct_index": 1,
+    "source": "https://patentlawjoe.com/patent-bar/practice-questions"
+  },
+  {
+    "id": 140,
+    "mpep_chapter": "Question 40 · Building the Application: Filing Date and Parts",
+    "topic": "Question 40 · Building the Application: Filing Date and Parts",
+    "front": "Three months after filing a provisional application, a practitioner wishes to file papers in that provisional application. In accordance with the patent laws, rules and procedures as related in the MPEP, which of the following statements about amending a provisional application after its filing date is correct?",
+    "back": "No amendment, other than to make the provisional application comply with the patent statute and all applicable regulations, may be made after the filing date of the provisional application",
+    "options": [
+      "Any amendment may be filed so long as it does not introduce new matter and is filed before the provisional is abandoned",
+      "No amendment, other than to make the provisional application comply with the patent statute and all applicable regulations, may be made after the filing date of the provisional application",
+      "Amendments are permitted only in response to a notice from the Office, since provisional applications are examined for compliance with 35 U.S.C. 112(a)",
+      "Amendments adding claims are permitted at any time during the 12-month pendency without payment of any fee",
+      "No paper of any kind may be filed in a provisional application after its filing date"
+    ],
+    "correct_index": 1,
+    "source": "https://patentlawjoe.com/patent-bar/practice-questions"
+  },
+  {
+    "id": 141,
+    "mpep_chapter": "Question 41 · Building the Application: Filing Date and Parts",
+    "topic": "Question 41 · Building the Application: Filing Date and Parts",
+    "front": "On September 9, 2025, a registered practitioner electronically filed a nonprovisional utility application under 35 U.S.C. 111(a). The filing included a specification, claims, drawings, and a document titled \"Application Data Sheet\" that contained all seven section headings, including a foreign priority claim to a Japanese application. The practitioner inadvertently left the ADS unsigned. No other paper contained the priority claim. In accordance with the patent laws, rules and procedures as related in the MPEP, which statement best describes the effect and the most appropriate action?",
+    "back": "The unsigned ADS is treated only as a transmittal letter, so no foreign priority claim has been made; the practitioner should promptly file a signed ADS containing the priority claim within the period set by 37 CFR 1.55",
+    "options": [
+      "The unsigned ADS is nonetheless part of the application because it bears the required title and headings, so the foreign priority claim is effective as of the application filing date",
+      "The unsigned ADS is effective for all bibliographic data except the foreign priority claim, which may be perfected only by amending the first sentence of the specification",
+      "The Office will not accord a filing date to the application until a signed ADS is furnished in reply to a notice of incomplete application",
+      "The unsigned ADS may be ratified at any time up to payment of the issue fee without a petition, because a signature defect is not a benefit or priority claim defect",
+      "The unsigned ADS is treated only as a transmittal letter, so no foreign priority claim has been made; the practitioner should promptly file a signed ADS containing the priority claim within the period set by 37 CFR 1.55"
+    ],
+    "correct_index": 4,
+    "source": "https://patentlawjoe.com/patent-bar/practice-questions"
+  },
+  {
+    "id": 142,
+    "mpep_chapter": "Question 42 · Building the Application: Filing Date and Parts",
+    "topic": "Question 42 · Building the Application: Filing Date and Parts",
+    "front": "In accordance with the patent laws, rules and procedures as related in the MPEP, which of the following is NOT required for a petition under 37 CFR 1.78(b), filed in 2025, to restore the benefit of a provisional application?",
+    "back": "A showing of the specific facts and circumstances establishing that the entire delay was unavoidable",
+    "options": [
+      "The reference required by 35 U.S.C. 119(e) and 37 CFR 1.78 to the prior-filed provisional application, which must be included in an application data sheet unless previously submitted in an application data sheet",
+      "The petition fee set forth in 37 CFR 1.17(m)",
+      "A statement that the delay in filing the subsequent nonprovisional application or international application designating the United States within the twelve-month period was unintentional",
+      "A showing of the specific facts and circumstances establishing that the entire delay was unavoidable",
+      "Filing of the petition in the subsequent application rather than in the provisional application"
+    ],
+    "correct_index": 3,
+    "source": "https://patentlawjoe.com/patent-bar/practice-questions"
+  },
+  {
+    "id": 143,
+    "mpep_chapter": "Question 43 · Building the Application: Filing Date and Parts",
+    "topic": "Question 43 · Building the Application: Filing Date and Parts",
+    "front": "Consider the following statements about an application data sheet filed on June 4, 2024 in a nonprovisional application under 35 U.S.C. 111(a):\n\nI. Identifying a practitioner's registration number by reference to a customer number in the representative information section appoints that practitioner as attorney of record.\nII. Providing the application number, filing date, status and relationship of a prior-filed nonprovisional application under the domestic benefit information heading constitutes the specific reference required by 35 U.S.C. 120 and 37 CFR 1.78.\nIII. Providing assignee information in the ADS substitutes for recording the assignment with the Office under 37 CFR part 3.\n\nWhich statement or statements are in accordance with the patent laws, rules and procedures as related in the MPEP?",
+    "back": "II only",
+    "options": [
+      "I only",
+      "II only",
+      "I and II",
+      "II and III",
+      "I, II and III"
+    ],
+    "correct_index": 1,
+    "source": "https://patentlawjoe.com/patent-bar/practice-questions"
+  },
+  {
+    "id": 144,
+    "mpep_chapter": "Question 44 · Building the Application: Filing Date and Parts",
+    "topic": "Question 44 · Building the Application: Filing Date and Parts",
+    "front": "Inventor Chen's provisional application was accorded a filing date of Friday, March 15, 2024. No request to convert the provisional application was filed. In accordance with the patent laws, rules and procedures as related in the MPEP, what is the last day on which a nonprovisional application may be filed that is entitled, without any petition, to claim the benefit of the provisional application under 35 U.S.C. 119(e)?",
+    "back": "Monday, March 17, 2025",
+    "options": [
+      "Monday, March 17, 2025",
+      "Friday, March 14, 2025",
+      "Saturday, March 15, 2025",
+      "Monday, May 19, 2025",
+      "Tuesday, September 15, 2026"
+    ],
+    "correct_index": 0,
+    "source": "https://patentlawjoe.com/patent-bar/practice-questions"
+  },
+  {
+    "id": 145,
+    "mpep_chapter": "Question 45 · Building the Application: Filing Date and Parts",
+    "topic": "Question 45 · Building the Application: Filing Date and Parts",
+    "front": "An international application designating the United States was published under PCT Article 21(2). The Patent Cooperation Treaty Request Form contained in the international application, and the front page of the publication, both omit a benefit claim under 35 U.S.C. 120 to an earlier-filed U.S. nonprovisional application. On Monday, June 10, 2024, the applicant enters the national stage under 35 U.S.C. 371. Wishing to obtain the benefit of the earlier U.S. application, the practitioner prepares to file a newly executed Patent Cooperation Treaty Request Form in the national stage application that includes the benefit claim. In accordance with the patent laws, rules and procedures as related in the MPEP, what is the most appropriate action?",
+    "back": "File an application data sheet under 37 CFR 1.76 containing the benefit claim, assuming the conditions and requirements for adding the benefit claim are otherwise satisfied",
+    "options": [
+      "File an application data sheet under 37 CFR 1.76 containing the benefit claim, assuming the conditions and requirements for adding the benefit claim are otherwise satisfied",
+      "File the new Patent Cooperation Treaty Request Form; under 37 CFR 1.76(g) a PCT Request Form submitted in the national stage satisfies the application data sheet requirement of 37 CFR 1.78",
+      "File the new Patent Cooperation Treaty Request Form accompanied by a clear indication that treatment of the application under 35 U.S.C. 111 is desired",
+      "Amend the first sentence of the specification to add the specific reference; no application data sheet is permitted in a national stage application",
+      "Request that the International Bureau issue a replacement sheet of the Patent Cooperation Treaty Request Form, which will then be effective to add the benefit claim in the national stage"
+    ],
+    "correct_index": 0,
+    "source": "https://patentlawjoe.com/patent-bar/practice-questions"
+  },
+  {
+    "id": 146,
+    "mpep_chapter": "Question 46 · Building the Application: Filing Date and Parts",
+    "topic": "Question 46 · Building the Application: Filing Date and Parts",
+    "front": "On Tuesday, April 16, 2024, a registered practitioner electronically files for inventor Ramos a paper titled \"Provisional Application for Patent\" containing a written description and enablement disclosure of a hydraulic valve as prescribed by 35 U.S.C. 112(a), together with a completed provisional application cover sheet. No claims and no drawings are included, although the subject matter is such that a drawing would ordinarily be useful to understand it. The basic filing fee is not paid until later. In accordance with the patent laws, rules and procedures as related in the MPEP, what filing date, if any, will the Office accord the provisional application?",
+    "back": "April 16, 2024, because the filing date of a provisional application is the date the specification, with or without claims, is received in the Office",
+    "options": [
+      "No filing date will be accorded until at least one claim is added, because a specification under 35 U.S.C. 112(a) must be accompanied by a claim",
+      "No filing date will be accorded until the drawing is filed, because the filing date is the date the specification and any required drawing are received",
+      "No filing date will be accorded until the basic filing fee under 37 CFR 1.16(d) is received, because the application must be accompanied by the fee required by law",
+      "April 16, 2024, but only if the practitioner files a petition and surcharge to excuse the missing drawing",
+      "April 16, 2024, because the filing date of a provisional application is the date the specification, with or without claims, is received in the Office"
+    ],
+    "correct_index": 4,
+    "source": "https://patentlawjoe.com/patent-bar/practice-questions"
+  },
+  {
+    "id": 147,
+    "mpep_chapter": "Question 47 · Building the Application: Filing Date and Parts",
+    "topic": "Question 47 · Building the Application: Filing Date and Parts",
+    "front": "In accordance with the patent laws, rules and procedures as related in the MPEP, which of the following statements concerning an application filed without all of the pages of the specification is NOT correct?",
+    "back": "An applicant who wishes to submit the omitted page(s) in a nonprovisional application and accept the date of that submission as the application filing date must file the omitted page(s) together with a petition under 37 CFR 1.181 with the fee set forth in 37 CFR 1.17(h)",
+    "options": [
+      "If the application papers contain nothing that can be construed as a written description, OPAP will mail a Notice of Incomplete Application indicating that the application lacks the specification required by 35 U.S.C. 112 and no filing date is granted",
+      "An applicant who wishes to submit the omitted page(s) in a nonprovisional application and accept the date of that submission as the application filing date must file the omitted page(s) together with a petition under 37 CFR 1.181 with the fee set forth in 37 CFR 1.17(h)",
+      "Failure to timely reply to an OPAP notice regarding omitted items in a nonprovisional application will result in abandonment of the application",
+      "An applicant may accept the application as deposited by filing a substitute specification that renumbers the pages consecutively and cancels any incomplete sentences, without adding the subject matter of the omitted page(s) and without adding new matter",
+      "In a non-design application filed under 37 CFR 1.53(b) on or after December 18, 2013 that contains something that can be construed as a specification, with or without claims, an OPAP notice will issue indicating that the papers have been accorded a filing date but lack some page(s) of the specification"
+    ],
+    "correct_index": 1,
+    "source": "https://patentlawjoe.com/patent-bar/practice-questions"
+  },
+  {
+    "id": 148,
+    "mpep_chapter": "Question 48 · Building the Application: Filing Date and Parts",
+    "topic": "Question 48 · Building the Application: Filing Date and Parts",
+    "front": "Ridge Tools LLC, a juristic entity that is the applicant under 37 CFR 1.42, filed a utility application on Tuesday, June 13, 2023. Registered practitioner Alvarez filed the application and is named in the application transmittal papers as acting in a representative capacity under 37 CFR 1.34. Registered practitioner Boyd is also clearly identified as a representative in those transmittal papers. No power of attorney under 37 CFR 1.32(b) has been filed. Consider who may change the correspondence address at this point:\n\nI. Practitioner Boyd, who is named in the application transmittal papers and acts in a representative capacity under 37 CFR 1.34.\nII. Ridge Tools LLC, the applicant under 37 CFR 1.42, by a paper signed by a patent practitioner.\nIII. Ridge Tools LLC's Director of Engineering, a non-practitioner with authority to act on behalf of the company, signing the change of address himself.\n\nIn accordance with the patent laws, rules and procedures as related in the MPEP, which of these may change the correspondence address?",
+    "back": "I and II",
+    "options": [
+      "I only",
+      "II only",
+      "I and II",
+      "II and III",
+      "I, II and III"
+    ],
+    "correct_index": 2,
+    "source": "https://patentlawjoe.com/patent-bar/practice-questions"
+  },
+  {
+    "id": 149,
+    "mpep_chapter": "Question 49 · Building the Application: Filing Date and Parts",
+    "topic": "Question 49 · Building the Application: Filing Date and Parts",
+    "front": "OPAP mailed a Notice of Omitted Items dated Friday, March 14, 2025, in a nonprovisional application, stating that pages 7-9 of the specification were missing. The practitioner has a date-stamped postcard receipt showing that pages 7-9 were in fact deposited with the application papers and wishes to petition under 37 CFR 1.53(e) with the fee set forth in 37 CFR 1.17(f) to establish prior receipt. The practitioner timely obtains a one-month extension of time under 37 CFR 1.136(a). What is the last day on which the petition may be filed?",
+    "back": "June 16, 2025",
+    "options": [
+      "May 14, 2025",
+      "May 16, 2025",
+      "June 14, 2025",
+      "June 16, 2025",
+      "July 14, 2025"
+    ],
+    "correct_index": 3,
+    "source": "https://patentlawjoe.com/patent-bar/practice-questions"
+  },
+  {
+    "id": 150,
+    "mpep_chapter": "Question 50 · Building the Application: Filing Date and Parts",
+    "topic": "Question 50 · Building the Application: Filing Date and Parts",
+    "front": "Registered practitioner Chen filed a continuation application under 35 U.S.C. 111(a) on May 6, 2025. The properly signed ADS filed with it gave the parent application's number and filing date under the domestic benefit information heading but left the relationship between the applications blank. The filing receipt shows no benefit claim. Chen is still well within the time period set by 37 CFR 1.78 for presenting a benefit claim. No action has been taken on the merits. In accordance with the patent laws, rules and procedures as related in the MPEP, what is the most appropriate action for Chen?",
+    "back": "File a corrected ADS in which the entire benefit claim, including the parent application number, filing date and the relationship \"continuation of,\" is shown with underlining, together with a request for a corrected filing receipt",
+    "options": [
+      "File a corrected ADS underlining only the added relationship \"continuation of,\" since the parent application number and filing date already appear in the ADS filed with the application",
+      "Amend the first sentence of the specification to recite that the application is a continuation of the parent, since a specific reference in the specification perfects the benefit claim without an ADS",
+      "File a corrected ADS in which the entire benefit claim, including the parent application number, filing date and the relationship \"continuation of,\" is shown with underlining, together with a request for a corrected filing receipt",
+      "File a corrected ADS presenting the benefit claim together with a petition for an unintentionally delayed benefit claim under 37 CFR 1.78(c), since a benefit claim missing from the filing receipt can be added only by petition",
+      "File a corrected ADS presenting the complete benefit claim without markings, since an ADS adding a claim that never appeared on a filing receipt is treated as an original ADS"
+    ],
+    "correct_index": 2,
+    "source": "https://patentlawjoe.com/patent-bar/practice-questions"
+  }
+]

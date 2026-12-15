@@ -2,9 +2,9 @@
   <rect x="0" y="0" width="300" height="480" fill="#ffffff"/>
   <rect x="5" y="5" width="290" height="470" fill="none" stroke="#333333"/>
   <rect x="15" y="15" width="270" height="45" fill="#dbe4f0" stroke="#333333"/>
-  <text x="150" y="43" text-anchor="middle" font-size="14" fill="#1a1a1a">PatentPrep (header)</text>
+  <text x="150" y="43" text-anchor="middle" font-size="14" fill="#1a1a1a">PatentPrep | Flashcards | Quiz</text>
   <rect x="15" y="70" width="130" height="30" fill="#eeeeee" stroke="#333333"/>
-  <text x="80" y="90" text-anchor="middle" font-size="12" fill="#1a1a1a">Timer 2:45</text>
+  <text x="80" y="90" text-anchor="middle" font-size="12" fill="#1a1a1a">Timer 01:30</text>
   <rect x="155" y="70" width="130" height="30" fill="#eeeeee" stroke="#333333"/>
   <text x="220" y="90" text-anchor="middle" font-size="12" fill="#1a1a1a">Question 3 of 10</text>
   <rect x="15" y="110" width="270" height="90" fill="#fdf6dd" stroke="#333333"/>
