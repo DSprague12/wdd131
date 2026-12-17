@@ -1,4 +1,4 @@
-import { getQuizHistory } from "./storage.js";
+import {getQuizHistory} from "./storage.js";
 
 const cardElements = {
   card: document.querySelector("#flashcard"),
@@ -24,26 +24,21 @@ let deck = [];
 let currentIndex = 0;
 
 async function loadCards() {
-  try {
-    const response = await fetch("./mpepCards.json");
-    if (!response.ok) {
-      throw new Error(`HTTP error! Status: ${response.status}`);
-    }
-
-    const data = await response.json();
-    const saved = JSON.parse(localStorage.getItem("patentPrepProgress")) || {};
-    cards = data.map((card) => ({
-      ...card,
-      known: Boolean(saved[card.id])
-    }));
-
-    updateBestQuizScore();
-    buildChapterFilter();
-    filterByChapter();
-  } catch (error) {
-    console.error(error);
-    cardElements.question.textContent = "Unable to load study cards.";
+  const response = await fetch("./mpepCards.json");
+  if (!response.ok) {
+    throw new Error(`HTTP error! Status: ${response.status}`);
   }
+
+  const data = await response.json();
+  const saved = JSON.parse(localStorage.getItem("patentPrepProgress")) || {};
+  cards = data.map((card) => ({
+    ...card,
+    known: Boolean(saved[card.id])
+  }));
+
+  updateBestQuizScore();
+  buildChapterFilter();
+  filterByChapter();
 }
 
 function buildChapterFilter() {

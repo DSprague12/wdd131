@@ -26,21 +26,14 @@ let answerTimeout;
 let quizRun = 0;
 
 async function loadCards() {
-  try {
-    const response = await fetch("./mpepCards.json");
-    if (!response.ok) {
-      throw new Error(`HTTP error! Status: ${response.status}`);
-    }
-
-    cards = await response.json();
-    updateBestQuizScore();
-    startQuiz();
-  } catch (error) {
-    console.error(error);
-    quizElements.chapter.textContent = "";
-    quizElements.question.textContent = "Unable to load quiz questions.";
-    quizElements.options.replaceChildren();
+  const response = await fetch("./mpepCards.json");
+  if (!response.ok) {
+    throw new Error(`HTTP error! Status: ${response.status}`);
   }
+
+  cards = await response.json();
+  updateBestQuizScore();
+  startQuiz();
 }
 
 function updateBestQuizScore(history = getQuizHistory()) {
